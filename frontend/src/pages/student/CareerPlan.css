@@ -1,0 +1,235 @@
+.career-plan-page {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 38px 0 64px;
+  color: var(--student-ink);
+}
+
+.career-plan-header {
+  max-width: 760px;
+  margin-bottom: 26px;
+}
+
+.career-plan-eyebrow {
+  margin: 0 0 8px;
+  color: var(--student-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.career-plan-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 4vw, 36px);
+}
+
+.career-plan-header > p:last-child,
+.career-plan-companies > p {
+  color: var(--student-muted);
+  line-height: 1.6;
+}
+
+.career-plan-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.career-plan-card {
+  padding: 22px;
+  border: 1px solid var(--student-border);
+  border-radius: 14px;
+  background: var(--student-surface);
+  box-shadow: 0 8px 24px rgba(23, 50, 77, 0.045);
+}
+
+.career-plan-card h2 {
+  margin: 0 0 18px;
+  font-size: 19px;
+}
+
+.career-plan-card > label {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 16px;
+  color: var(--student-ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.career-plan-card select,
+.career-plan-card input[type="date"] {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid var(--student-border);
+  border-radius: 8px;
+  background: var(--student-canvas);
+  color: var(--student-ink);
+  font: inherit;
+}
+
+.career-plan-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.career-plan-fields label {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.career-plan-hint,
+.career-plan-empty {
+  color: var(--student-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.career-plan-role-list,
+.career-plan-company-list,
+.career-plan-other-opportunities {
+  display: grid;
+  gap: 9px;
+}
+
+.career-plan-role {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--student-border);
+  border-radius: 9px;
+  background: var(--student-canvas);
+  color: var(--student-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.career-plan-role.is-selected {
+  border-color: var(--student-primary);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--student-primary) 16%, transparent);
+}
+
+.career-plan-role span,
+.career-plan-role small,
+.career-plan-company small,
+.career-plan-other-opportunities span,
+.career-plan-other-opportunities small {
+  color: var(--student-muted);
+  font-size: 12px;
+}
+
+.career-plan-other-opportunities {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--student-border);
+}
+
+.career-plan-other-opportunities h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.career-plan-other-opportunities article {
+  display: grid;
+  gap: 5px;
+  padding: 11px 12px;
+  border: 1px solid var(--student-border);
+  border-radius: 8px;
+  background: var(--student-canvas);
+}
+
+.career-plan-linked-courses {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--student-border);
+}
+
+.career-plan-linked-courses h3 {
+  margin: 0 0 9px;
+  font-size: 14px;
+}
+
+.career-plan-linked-courses p {
+  margin: 6px 0;
+  color: var(--student-muted);
+  font-size: 13px;
+}
+
+.career-plan-company {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--student-border);
+  border-radius: 8px;
+  background: var(--student-canvas);
+}
+
+.career-plan-company input {
+  margin-top: 3px;
+  accent-color: var(--student-primary);
+}
+
+.career-plan-company span {
+  display: grid;
+  gap: 3px;
+}
+
+.career-plan-companies {
+  grid-column: 1 / -1;
+}
+
+.career-plan-save {
+  min-height: 44px;
+  margin-top: 18px;
+  padding: 0 19px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--student-primary);
+  color: #fff;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.career-plan-save:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.career-plan-notice {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.career-plan-error {
+  border: 1px solid #d88a8a;
+  background: #fff1f1;
+  color: #852d2d;
+}
+
+.career-plan-success {
+  border: 1px solid #86b89a;
+  background: #effaf2;
+  color: #28643a;
+}
+
+@media (max-width: 760px) {
+  .career-plan-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .career-plan-companies {
+    grid-column: auto;
+  }
+}

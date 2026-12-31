@@ -1,0 +1,249 @@
+.career-catalogue-page {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 34px 0 56px;
+  color: var(--admin-ink);
+}
+
+.career-catalogue-header {
+  margin-bottom: 22px;
+}
+
+.career-catalogue-header p {
+  margin: 0 0 6px;
+  color: var(--admin-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.career-catalogue-header h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.career-catalogue-header span {
+  color: var(--admin-muted);
+  line-height: 1.5;
+}
+
+.career-catalogue-notice {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+.career-catalogue-notice.is-error {
+  border: 1px solid #d88a8a;
+  background: #fff1f1;
+  color: #852d2d;
+}
+
+.career-catalogue-notice.is-success {
+  border: 1px solid #86b89a;
+  background: #effaf2;
+  color: #28643a;
+}
+
+.career-catalogue-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 18px;
+  padding: 5px;
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: var(--admin-soft);
+  width: fit-content;
+}
+
+.career-catalogue-tabs button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--admin-muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.career-catalogue-tabs button[aria-selected="true"] {
+  background: var(--admin-primary);
+  color: #fff;
+}
+
+.career-catalogue-columns {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(0, 1.1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.career-catalogue-form,
+.career-catalogue-list {
+  display: grid;
+  gap: 13px;
+  padding: 20px;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+  background: var(--admin-surface);
+}
+
+.career-catalogue-form h2,
+.career-catalogue-list h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.career-catalogue-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.career-catalogue-form input,
+.career-catalogue-form select,
+.career-catalogue-form textarea {
+  width: 100%;
+  min-height: 39px;
+  padding: 8px 10px;
+  border: 1px solid var(--admin-border);
+  border-radius: 7px;
+  background: var(--admin-canvas, #fff);
+  color: var(--admin-ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.career-catalogue-form select[multiple] {
+  min-height: 150px;
+}
+
+.career-catalogue-two-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.career-catalogue-form .career-catalogue-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.career-catalogue-checkbox input {
+  width: auto;
+  min-height: auto;
+}
+
+.career-catalogue-form > small,
+.career-catalogue-list article small {
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+.career-catalogue-form-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.career-catalogue-form-actions button {
+  flex: 1;
+  min-height: 42px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--admin-primary);
+  color: #fff;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.career-catalogue-form-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.career-catalogue-form-actions .career-catalogue-cancel {
+  border: 1px solid var(--admin-border);
+  background: transparent;
+  color: var(--admin-muted);
+}
+
+.career-catalogue-list article {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--admin-border);
+}
+
+.career-catalogue-list article:last-of-type {
+  border-bottom: 0;
+}
+
+.career-catalogue-list article div {
+  display: grid;
+  gap: 5px;
+}
+
+.career-catalogue-list article button {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border: 1px solid var(--admin-border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--admin-muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.career-catalogue-row-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.career-catalogue-poster-row img {
+  width: 66px;
+  height: 66px;
+  flex: 0 0 auto;
+  border: 1px solid var(--admin-border);
+  border-radius: 6px;
+  background: #fff;
+  object-fit: cover;
+}
+
+.career-catalogue-form > p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .career-catalogue-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .career-catalogue-tabs {
+    width: 100%;
+  }
+
+  .career-catalogue-tabs button {
+    flex: 1 1 40%;
+    padding: 9px 6px;
+    font-size: 12px;
+  }
+
+  .career-catalogue-two-fields {
+    grid-template-columns: 1fr;
+  }
+}

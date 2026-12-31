@@ -1,0 +1,622 @@
+.admin-upskilling {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-upskilling__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 150px;
+}
+
+.admin-upskilling__intro {
+  min-width: 0;
+}
+
+.admin-upskilling__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 0 13px;
+  border: 1px solid #cbd4d8;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #34444d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-upskilling__back:hover {
+  background: #edf1f2;
+}
+
+.admin-upskilling__back span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.admin-upskilling__intro h1 {
+  margin: 14px 0 5px;
+}
+
+.admin-upskilling__intro p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.admin-upskilling__hero-art {
+  position: relative;
+  display: grid;
+  flex: 0 0 260px;
+  height: 140px;
+  place-items: center;
+}
+
+.admin-upskilling__art-orbit {
+  position: absolute;
+  width: 138px;
+  height: 138px;
+  border-radius: 50%;
+  background: #e8ebf3;
+}
+
+.admin-upskilling__art-orbit::after {
+  position: absolute;
+  top: 4px;
+  right: -42px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #e5f1ee;
+  content: "";
+}
+
+.admin-upskilling__art-tile {
+  position: relative;
+  display: grid;
+  width: 112px;
+  height: 92px;
+  place-items: center;
+  border: 1px solid #dfe4e6;
+  border-radius: 18px;
+  background: #3e5265;
+  box-shadow: 0 5px 16px rgba(40, 52, 60, 0.12);
+  transform: rotate(-5deg);
+}
+
+.admin-upskilling__art-tile svg {
+  width: 68px;
+  height: 68px;
+}
+
+.admin-upskilling__art-note {
+  position: absolute;
+  right: 3px;
+  bottom: 8px;
+  display: grid;
+  gap: 5px;
+  width: 82px;
+  padding: 12px;
+  border: 1px solid #e3e3da;
+  border-radius: 10px;
+  background: #fffaf0;
+  transform: rotate(5deg);
+}
+
+.admin-upskilling__art-note span {
+  height: 4px;
+  border-radius: 4px;
+  background: #d7d9d4;
+}
+
+.admin-upskilling__art-note span:first-child {
+  width: 65%;
+  background: #c59a50;
+}
+
+.admin-shell .admin-card.admin-upskilling__create {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+  margin: 0;
+  padding: 22px !important;
+  border: 1px solid #dfe4e1 !important;
+  border-radius: 14px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 7px rgba(40, 52, 60, 0.045) !important;
+}
+
+.admin-upskilling__create h2 {
+  margin: 0;
+  color: #28343c;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.admin-upskilling__create-fields {
+  display: grid;
+  width: min(100%, 430px);
+  gap: 12px;
+}
+
+.admin-upskilling__create-fields label,
+.admin-upskilling__edit-form label,
+.admin-upskilling__add-form label {
+  display: grid;
+  gap: 6px;
+  color: #34424a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-upskilling__optional {
+  color: #718087;
+  font-weight: 500;
+}
+
+.admin-upskilling__create-fields input,
+.admin-upskilling__edit-form input,
+.admin-upskilling__add-form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 11px;
+  border: 1px solid #d2d9d6 !important;
+  border-radius: 8px !important;
+  background: #ffffff !important;
+  color: #28343c !important;
+  font: inherit;
+  font-size: 13px;
+}
+
+.admin-upskilling__create-fields input:focus,
+.admin-upskilling__edit-form input:focus,
+.admin-upskilling__add-form input:focus {
+  border-color: #53766f !important;
+  box-shadow: 0 0 0 3px rgba(63, 129, 120, 0.13) !important;
+  outline: none;
+}
+
+.admin-upskilling__primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 16px;
+  border: 1px solid #344e64;
+  border-radius: 8px;
+  background: #344e64;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.admin-upskilling__primary:hover:not(:disabled) {
+  border-color: #263d50;
+  background: #263d50;
+}
+
+.admin-upskilling__primary:disabled,
+.admin-upskilling__action:disabled,
+.admin-upskilling__cancel:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.admin-upskilling__feedback {
+  margin: -8px 0 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+}
+
+.admin-upskilling__feedback--error {
+  border: 1px solid #edc9c4;
+  background: #fbefed;
+  color: #91483f;
+}
+
+.admin-upskilling__feedback--success {
+  border: 1px solid #c7dfd8;
+  background: #edf5f2;
+  color: #35685e;
+}
+
+.admin-upskilling__section-heading {
+  margin-bottom: 12px;
+}
+
+.admin-upskilling__section-heading h2 {
+  margin: 0;
+  color: #28343c;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.admin-upskilling__list {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-shell .admin-card.admin-upskilling__skill {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  margin: 0;
+  padding: 16px 18px !important;
+  border: 1px solid #dfe4e1 !important;
+  border-radius: 14px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 7px rgba(40, 52, 60, 0.045) !important;
+}
+
+.admin-upskilling__skill-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 15px;
+  background: #e9edf6;
+  color: #4a587e;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.admin-upskilling__skill:nth-child(5n + 2) .admin-upskilling__skill-icon {
+  background: #e5f1ee;
+  color: #3f746c;
+}
+
+.admin-upskilling__skill:nth-child(5n + 3) .admin-upskilling__skill-icon {
+  background: #f7efdf;
+  color: #84632a;
+}
+
+.admin-upskilling__skill:nth-child(5n + 4) .admin-upskilling__skill-icon {
+  background: #f7e9e5;
+  color: #9b5b4e;
+}
+
+.admin-upskilling__skill:nth-child(5n + 5) .admin-upskilling__skill-icon {
+  background: #e7eef5;
+  color: #405f7a;
+}
+
+.admin-upskilling__skill-content {
+  min-width: 0;
+}
+
+.admin-upskilling__skill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.admin-upskilling__skill-header h3 {
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #28343c;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.admin-upskilling__status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.admin-upskilling__status--added {
+  background: #e7f2ef;
+  color: #285d54;
+}
+
+.admin-upskilling__status--needed {
+  background: #fff1d8;
+  color: #805719;
+}
+
+.admin-upskilling__resource-wrap + .admin-upskilling__resource-wrap {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e8ecea;
+}
+
+.admin-upskilling__resource {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.admin-upskilling__resource-info {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  color: #59666f;
+  font-size: 11.5px;
+}
+
+.admin-upskilling__resource-info strong {
+  color: #34424a;
+  font-size: 12px;
+}
+
+.admin-upskilling__resource-info a {
+  overflow-wrap: anywhere;
+  color: #376c76;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.admin-upskilling__resource-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-upskilling__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid #cbd4d8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #34444d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.admin-upskilling__action:hover:not(:disabled) {
+  background: #edf1f2;
+}
+
+.admin-upskilling__action svg {
+  width: 15px;
+  height: 15px;
+}
+
+.admin-upskilling__action--delete {
+  border-color: #e2c6c1;
+  color: #93483e;
+}
+
+.admin-upskilling__action--delete:hover:not(:disabled) {
+  background: #fae9e7;
+}
+
+.admin-upskilling__edit-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #f3f6f5;
+}
+
+.admin-upskilling__edit-form label {
+  flex: 1;
+}
+
+.admin-upskilling__cancel {
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid #cbd4d8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #46545d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-upskilling__cancel:hover:not(:disabled) {
+  background: #edf1f2;
+}
+
+.admin-upskilling__add-form {
+  display: grid;
+  grid-template-columns: minmax(180px, 260px) minmax(160px, 1fr) auto auto;
+  align-items: end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.admin-upskilling__hint {
+  align-self: center;
+  color: #68757d;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.admin-upskilling__empty {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #dfe4e1;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #5f6b73;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .admin-upskilling__header {
+    min-height: 0;
+  }
+
+  .admin-upskilling__hero-art {
+    flex-basis: 185px;
+    height: 120px;
+  }
+
+  .admin-upskilling__art-orbit {
+    width: 110px;
+    height: 110px;
+  }
+
+  .admin-upskilling__art-tile {
+    width: 90px;
+    height: 76px;
+  }
+
+  .admin-upskilling__art-tile svg {
+    width: 56px;
+    height: 56px;
+  }
+
+  .admin-upskilling__art-note {
+    right: 0;
+    bottom: 2px;
+    width: 68px;
+    padding: 9px;
+  }
+
+  .admin-upskilling__resource {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-upskilling {
+    gap: 16px;
+  }
+
+  .admin-upskilling__header {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .admin-upskilling__hero-art {
+    flex-basis: 100px;
+    height: 94px;
+    margin-top: 38px;
+  }
+
+  .admin-upskilling__art-orbit {
+    width: 82px;
+    height: 82px;
+  }
+
+  .admin-upskilling__art-orbit::after {
+    right: -10px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .admin-upskilling__art-tile {
+    width: 66px;
+    height: 60px;
+    border-radius: 14px;
+  }
+
+  .admin-upskilling__art-tile svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .admin-upskilling__art-note {
+    display: none;
+  }
+
+  .admin-shell .admin-card.admin-upskilling__create {
+    padding: 17px !important;
+  }
+
+  .admin-shell .admin-card.admin-upskilling__skill {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 11px;
+    padding: 14px !important;
+  }
+
+  .admin-upskilling__skill-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    font-size: 19px;
+  }
+
+  .admin-upskilling__skill-header {
+    align-items: flex-start;
+  }
+
+  .admin-upskilling__resource-actions {
+    flex-wrap: wrap;
+  }
+
+  .admin-upskilling__add-form {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .admin-upskilling__hint {
+    align-self: auto;
+  }
+
+  .admin-upskilling__edit-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 430px) {
+  .admin-upskilling__hero-art {
+    flex-basis: 68px;
+    margin-top: 42px;
+  }
+
+  .admin-upskilling__art-orbit {
+    width: 64px;
+    height: 64px;
+  }
+
+  .admin-upskilling__art-orbit::after {
+    width: 32px;
+    height: 32px;
+  }
+
+  .admin-upskilling__art-tile {
+    width: 52px;
+    height: 50px;
+  }
+
+  .admin-upskilling__art-tile svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .admin-upskilling__skill-header {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
