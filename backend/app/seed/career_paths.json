@@ -1,0 +1,15 @@
+[
+  {
+    "name": "TODO_VERIFY - Software Engineering",
+    "description": "TODO_VERIFY: Career path for students interested in software development.",
+    "typical_roles": ["Software Developer", "QA Engineer"],
+    "core_skills": ["programming", "testing", "problem solving"],
+    "tools": ["Git", "TODO_VERIFY"],
+    "certifications": ["TODO_VERIFY"],
+    "salary_min": null,
+    "salary_max": null,
+    "salary_source": null,
+    "salary_last_updated": null,
+    "source_url": null
+  }
+]

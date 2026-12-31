@@ -1,0 +1,25 @@
+.app-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0 4px;
+  color: #60758a;
+  font-size: 13px;
+}
+
+.app-pagination button {
+  padding: 7px 11px;
+  border: 1px solid #cbd8e3;
+  border-radius: 8px;
+  background: #fff;
+  color: #234e70;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.app-pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}

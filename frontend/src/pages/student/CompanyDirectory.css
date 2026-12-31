@@ -1,0 +1,217 @@
+.company-directory {
+  min-height: 100vh;
+  padding: 32px 40px 48px;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--student-ink);
+}
+
+.company-directory__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.company-directory__header h1 {
+  margin: 3px 0 6px;
+  font-size: 30px;
+}
+
+.company-directory__header p {
+  margin: 0;
+  color: var(--student-muted);
+}
+
+.company-directory__eyebrow {
+  color: var(--student-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.company-directory__count {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: var(--student-blue);
+  color: var(--student-ink);
+  font-size: 13px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.company-directory__filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid var(--student-border);
+  border-radius: 12px;
+  background: var(--student-surface);
+}
+
+.company-directory__filters label {
+  display: grid;
+  gap: 6px;
+  color: var(--student-muted);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.company-directory__filters input,
+.company-directory__filters select {
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--student-border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--student-ink);
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.company-directory__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.company-directory__card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 18px;
+  border: 1px solid var(--student-border);
+  border-radius: 12px;
+  background: var(--student-surface);
+  box-shadow: 0 5px 14px rgba(38, 63, 87, 0.08);
+}
+
+.company-directory__card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-directory__card h2 {
+  margin: 0 0 3px;
+  font-size: 17px;
+}
+
+.company-directory__card-heading p {
+  margin: 0;
+  color: var(--student-muted);
+  font-size: 13px;
+}
+
+.company-directory__logo {
+  display: grid;
+  flex: 0 0 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--student-blue);
+  color: var(--student-primary);
+  font-weight: 850;
+  object-fit: cover;
+}
+
+.company-directory__description {
+  margin: 16px 0;
+  color: var(--student-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.company-directory__vacancies {
+  margin: 12px 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--student-border);
+}
+
+.company-directory__vacancy-toggle {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  background: transparent;
+  color: var(--student-primary);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+}
+
+.company-directory__vacancy-list {
+  display: grid;
+  gap: 8px;
+  margin: 4px 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.company-directory__vacancy-list button {
+  width: 100%;
+  display: grid;
+  gap: 3px;
+  padding: 9px 10px;
+  border: 1px solid var(--student-border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--student-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.company-directory__vacancy-list button:hover {
+  border-color: var(--student-primary);
+}
+
+.company-directory__vacancy-list span,
+.company-directory__vacancy-empty {
+  color: var(--student-muted);
+  font-size: 12px;
+}
+
+.company-directory__card a,
+.company-directory__no-link {
+  margin-top: auto;
+  color: var(--student-primary);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.company-directory__no-link {
+  color: var(--student-muted);
+  font-weight: 600;
+}
+
+.company-directory__message {
+  padding: 24px;
+  color: var(--student-muted);
+  text-align: center;
+}
+
+.company-directory__message--error {
+  color: #852d2d;
+}
+
+@media (max-width: 700px) {
+  .company-directory {
+    padding: 24px 20px 40px;
+  }
+
+  .company-directory__header,
+  .company-directory__filters {
+    grid-template-columns: 1fr;
+  }
+
+  .company-directory__header {
+    display: grid;
+  }
+}

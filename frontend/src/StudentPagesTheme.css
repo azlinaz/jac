@@ -1,0 +1,459 @@
+.student-page-content--themed {
+  --student-primary: #0b1f3a;
+  --student-blue: #e5ecf6;
+  --student-green: #e4efe8;
+  --student-mint: #e5f1ed;
+  --student-ink: #2b363d;
+  --student-muted: #5b6971;
+  --student-canvas: #f4f6f5;
+  --student-surface: #ffffff;
+  --student-border: rgba(35, 62, 96, 0.2);
+  --student-blue-soft: #dfe8f4;
+  --student-green-soft: #e7f0eb;
+  --student-mint-soft: #e7f1ed;
+  background-color: var(--student-canvas);
+  color: var(--student-ink);
+}
+
+.student-page-content--themed *,
+.student-page-content--themed *::before,
+.student-page-content--themed *::after {
+  background-image: none !important;
+}
+
+.student-page-content--themed > .career-opportunities,
+.student-page-content--themed > .simulation-page,
+.student-page-content--themed > .portfolio-page,
+.student-page-content--themed > .my-applications,
+.student-page-content--themed > .resume-builder,
+.student-page-content--themed > .resume-eval,
+.student-page-content--themed > .resume-optimization {
+  background-color: var(--student-canvas) !important;
+  color: var(--student-ink);
+}
+
+.student-page-content--themed :is(h1, h2, h3, h4),
+.student-page-content--themed p:not([role="alert"]) {
+  color: var(--student-ink) !important;
+}
+
+.student-page-content--themed label,
+.student-page-content--themed small,
+.student-page-content--themed li,
+.student-page-content--themed .career-job__company,
+.student-page-content--themed .career-job__meta,
+.student-page-content--themed .simulation-task__company,
+.student-page-content--themed .simulation-task__description,
+.student-page-content--themed .simulation-hero__subtitle,
+.student-page-content--themed .career-hero__description,
+.student-page-content--themed .portfolio-hero__subtitle,
+.student-page-content--themed .applications-hero__subtitle,
+.student-page-content--themed .resume-builder__subtitle,
+.student-page-content--themed .resume-eval__subtitle,
+.student-page-content--themed .resume-optimization__subtitle {
+  color: var(--student-muted) !important;
+}
+
+.student-page-content--themed a:not(.career-hero__button):not(.career-job__details):not(.portfolio-apply) {
+  color: #1d4e89;
+}
+
+.student-page-content--themed [role="alert"] {
+  color: #a13e4b !important;
+}
+
+.student-page-content--themed .career-hero,
+.student-page-content--themed .simulation-hero,
+.student-page-content--themed .portfolio-hero,
+.student-page-content--themed .applications-hero,
+.student-page-content--themed .resume-builder__heading,
+.student-page-content--themed .resume-eval__hero,
+.student-page-content--themed .resume-optimization__hero {
+  border: 1px solid #d6dfdc !important;
+  border-radius: 16px;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .career-hero {
+  background-color: #e6edf7 !important;
+}
+
+.student-page-content--themed .simulation-hero {
+  background-color: #e7edf6 !important;
+}
+
+.student-page-content--themed .portfolio-hero {
+  background-color: #e9eef6 !important;
+}
+
+.student-page-content--themed .applications-hero {
+  background-color: #e5ebf4 !important;
+}
+
+.student-page-content--themed .resume-builder__heading {
+  background-color: #e6edf7 !important;
+}
+
+.student-page-content--themed .resume-eval__hero {
+  background-color: #e7edf6 !important;
+}
+
+.student-page-content--themed .resume-optimization__hero {
+  background-color: #e9eef6 !important;
+}
+
+.student-page-content--themed .career-hero__title,
+.student-page-content--themed .simulation-hero__title,
+.student-page-content--themed .portfolio-hero__title,
+.student-page-content--themed .applications-hero__title,
+.student-page-content--themed .resume-builder__title,
+.student-page-content--themed .resume-eval__title,
+.student-page-content--themed .resume-optimization__title {
+  color: #28343c !important;
+}
+
+.student-page-content--themed .career-hero__art,
+.student-page-content--themed .career-hero__scene {
+  background-color: #d4dfef !important;
+}
+
+.student-page-content--themed .simulation-hero__art {
+  background-color: #d9e3f0 !important;
+}
+
+.student-page-content--themed .portfolio-hero__art {
+  background-color: #dfe7f2 !important;
+}
+
+.student-page-content--themed .resume-eval__illustration {
+  background-color: #dce5f1 !important;
+}
+
+.student-page-content--themed .career-score,
+.student-page-content--themed .career-score__skills {
+  background-color: #ffffff !important;
+}
+
+.student-page-content--themed .career-score__ring,
+.student-page-content--themed .resume-eval__score-ring {
+  background-color: #d8e2f0 !important;
+}
+
+.student-page-content--themed .resume-eval__score-card--ats .resume-eval__score-ring {
+  background-color: #d4dfef !important;
+}
+
+.student-page-content--themed .career-job,
+.student-page-content--themed .simulation-task,
+.student-page-content--themed .simulation-session,
+.student-page-content--themed .portfolio-card:not(.portfolio-card--results),
+.student-page-content--themed .application-card,
+.student-page-content--themed .resume-editor,
+.student-page-content--themed .resume-preview-panel,
+.student-page-content--themed .resume-paper,
+.student-page-content--themed .resume-eval__details,
+.student-page-content--themed .resume-eval__issue-group,
+.student-page-content--themed .resume-eval__skill-panel,
+.student-page-content--themed .resume-eval__job-panel,
+.student-page-content--themed .resume-eval__bullet-results,
+.student-page-content--themed .resume-optimization__panel,
+.student-page-content--themed .resume-optimization__saved {
+  border-color: #d9e1de !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 8px rgba(43, 54, 61, 0.05) !important;
+}
+
+.student-page-content--themed .portfolio-card--results {
+  border-color: #d4e2dc !important;
+  background-color: #eef4f1 !important;
+}
+
+.student-page-content--themed .portfolio-profile {
+  border: 1px solid #d2e0d9 !important;
+  background-color: #e6f0eb !important;
+  color: var(--student-ink) !important;
+}
+
+.student-page-content--themed .portfolio-profile__name {
+  color: #28343c !important;
+}
+
+.student-page-content--themed .portfolio-profile__meta {
+  color: #5b6971 !important;
+}
+
+.student-page-content--themed .portfolio-profile__edit,
+.student-page-content--themed .resume-builder__button:not(.resume-builder__button--primary),
+.student-page-content--themed .resume-eval__button:not(.resume-eval__button--primary),
+.student-page-content--themed .resume-optimization__nav-button:not(.is-active),
+.student-page-content--themed .career-tab:not([aria-pressed="true"]),
+.student-page-content--themed .career-pagination__button:not([aria-current="page"]),
+.student-page-content--themed .simulation-filter__reset {
+  border-color: #cbd6d2 !important;
+  background-color: #ffffff !important;
+  color: #3b4a52 !important;
+}
+
+.student-page-content--themed .portfolio-profile__edit:hover,
+.student-page-content--themed .resume-builder__button:not(.resume-builder__button--primary):hover:not(:disabled),
+.student-page-content--themed .resume-eval__button:not(.resume-eval__button--primary):hover:not(:disabled),
+.student-page-content--themed .resume-optimization__nav-button:not(.is-active):hover,
+.student-page-content--themed .career-tab:not([aria-pressed="true"]):hover,
+.student-page-content--themed .career-pagination__button:not([aria-current="page"]):hover,
+.student-page-content--themed .simulation-filter__reset:hover {
+  background-color: #edf3f0 !important;
+}
+
+.student-page-content--themed .career-job__skill,
+.student-page-content--themed .portfolio-chip,
+.student-page-content--themed .resume-eval__tag {
+  border-color: #d5dfdb !important;
+  background-color: #edf2ef !important;
+  color: #3c5149 !important;
+}
+
+.student-page-content--themed .resume-eval__tag--missing {
+  border-color: #e5c9c4 !important;
+  background-color: #f8ecea !important;
+  color: #93483e !important;
+}
+
+.student-page-content--themed .career-hero__button,
+.student-page-content--themed .career-pagination__button[aria-current="page"],
+.student-page-content--themed .resume-builder__button--primary {
+  border-color: #0b1f3a !important;
+  background-color: #0b1f3a !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .career-job__details,
+.student-page-content--themed .simulation-button,
+.student-page-content--themed .resume-eval__button--primary {
+  border-color: #326d64 !important;
+  background-color: #326d64 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .portfolio-apply {
+  border-color: #795b32 !important;
+  background-color: #795b32 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .resume-eval__advisor-button {
+  border-color: #665479 !important;
+  background-color: #665479 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .resume-optimization__analyze {
+  border-color: #76563a !important;
+  background-color: #76563a !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .career-tab[aria-pressed="true"] {
+  border-color: #0b1f3a !important;
+  background-color: #0b1f3a !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .resume-optimization__nav-button.is-active {
+  border-color: #b6cbc1 !important;
+  background-color: #e4eee9 !important;
+  color: #315f53 !important;
+  box-shadow: none !important;
+}
+
+.student-page-content--themed .resume-optimization__nav-button.is-active svg {
+  color: #315f53 !important;
+}
+
+.student-page-content--themed .career-hero__button:hover,
+.student-page-content--themed .career-pagination__button[aria-current="page"]:hover,
+.student-page-content--themed .resume-builder__button--primary:hover:not(:disabled) {
+  border-color: #061629 !important;
+  background-color: #061629 !important;
+}
+
+.student-page-content--themed .career-job__details:hover,
+.student-page-content--themed .simulation-button:hover:not(:disabled),
+.student-page-content--themed .resume-eval__button--primary:hover:not(:disabled) {
+  border-color: #285d55 !important;
+  background-color: #285d55 !important;
+}
+
+.student-page-content--themed .portfolio-apply:hover:not(:disabled) {
+  border-color: #614725 !important;
+  background-color: #614725 !important;
+}
+
+.student-page-content--themed .resume-eval__advisor-button:hover {
+  border-color: #514163 !important;
+  background-color: #514163 !important;
+}
+
+.student-page-content--themed .resume-optimization__analyze:hover:not(:disabled) {
+  border-color: #5f432c !important;
+  background-color: #5f432c !important;
+}
+
+.student-page-content--themed .career-score__label,
+.student-page-content--themed .career-score__note,
+.student-page-content--themed .career-score__skills strong {
+  color: #34424a !important;
+}
+
+.student-page-content--themed .student-page-content__placeholder {
+  background-color: var(--student-surface) !important;
+}
+
+.overview-welcome {
+  border-color: #d7e0dc;
+  background: #e6edf7;
+  box-shadow: 0 3px 10px rgba(43, 54, 61, 0.05);
+}
+
+.overview-eyebrow,
+.overview-welcome h1,
+.overview-welcome-subtitle,
+.overview-updated,
+.overview-card-heading h2,
+.overview-panel-heading h2,
+.overview-quick-access h2,
+.overview-readiness-copy h3,
+.overview-readiness-copy p,
+.overview-stat-card,
+.overview-panel-heading p,
+.overview-weekday,
+.overview-calendar-day,
+.overview-quick-action,
+.overview-quick-copy > span {
+  color: #34424a;
+}
+
+.overview-profile-badge {
+  background: #dfe8f4;
+  color: #0b1f3a;
+}
+
+.overview-profile-badge span {
+  background: #244b78;
+}
+
+.overview-updated,
+.overview-readiness-copy p,
+.overview-panel-heading p,
+.overview-weekday,
+.overview-quick-copy > span {
+  color: #5b6971;
+}
+
+.overview-cap,
+.overview-cap svg {
+  color: #1d4e89;
+  fill: #1d4e89;
+  stroke: #1d4e89;
+}
+
+.overview-readiness-card {
+  border-color: #e6dfce;
+  background: #f8f5ed;
+}
+
+.overview-readiness-ring {
+  background: #d8e2f0;
+}
+
+.overview-readiness-ring::before {
+  background: #f8f5ed;
+}
+
+.overview-readiness-ring span,
+.overview-readiness-copy button {
+  color: #315f53;
+}
+
+.overview-card-heading h2 svg,
+.overview-panel-heading h2 svg,
+.overview-quick-access h2 svg {
+  color: #3f746c;
+}
+
+.overview-getting-started {
+  background: #f7edd9;
+  color: #795d2b;
+}
+
+.overview-stat-icon.blue,
+.overview-quick-icon.blue {
+  background: #dfe8f4;
+  color: #1d4e89;
+}
+
+.overview-stat-icon.green,
+.overview-quick-icon.green {
+  background: #e1eee8;
+  color: #3a7466;
+}
+
+.overview-panel {
+  border-color: #d9e1de;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(43, 54, 61, 0.05);
+}
+
+.overview-calendar-day {
+  border-color: #dce3e0;
+}
+
+.overview-calendar-day.is-today {
+  border-color: #a0b7ad;
+  background: #e4ebf5;
+}
+
+.overview-event.opportunity {
+  background: #e3eaf4;
+  color: #1d4e89;
+}
+
+.overview-event.application {
+  background: #e1eee8;
+  color: #35685e;
+}
+
+.overview-quick-action {
+  border-color: #d9e1de;
+  background: #ffffff;
+}
+
+.overview-quick-action:hover {
+  background: #f1f6f3;
+}
+
+.overview-quick-icon.orange {
+  background: #f7edd9;
+  color: #795d2b;
+}
+
+.overview-quick-arrow {
+  color: #3f746c;
+}
+
+@media (max-width: 700px) {
+  .student-page-content--themed .career-hero,
+  .student-page-content--themed .simulation-hero,
+  .student-page-content--themed .portfolio-hero,
+  .student-page-content--themed .applications-hero,
+  .student-page-content--themed .resume-builder__heading,
+  .student-page-content--themed .resume-eval__hero,
+  .student-page-content--themed .resume-optimization__hero {
+    background-image: none !important;
+  }
+}
